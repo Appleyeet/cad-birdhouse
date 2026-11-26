@@ -10,7 +10,7 @@ This is a birdhouse I created on OnShape! It is meant to be *simple*, *affordabl
 
 | Item | Details |
 | :--- | :--- |
-| **Bambu Lab Silver PLA Basic** | Or preferred color |
+| **Bambu Lab Silver PLA Basic** | Or preferred color (about $18 USD) |
 
 
 <img width="332" height="415" alt="Screenshot 2026-06-29 132715" src="https://github.com/user-attachments/assets/5d069627-ec08-46bb-88b1-e63143f0b3b5" />
