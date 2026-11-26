@@ -1,5 +1,7 @@
 # cad-birdhouse
-This is a birdhouse I created on OnShape! It is meant to be *simple*, *affordable*, <ins>feature a birdbath</ins>, and it <ins>has a large ring for easy hanging</ins>! I decided to create this birdhouse so I can use it in my own home, and I also generally thought this would be a cool project to make. I also created a poster and research slides to assist in the creation of this project!
+This is a birdhouse I created on OnShape! It is meant to be *simple*, *affordable*, <ins>feature a birdbath</ins>, and it <ins>has a large ring for easy hanging</ins>! I decided to create this birdhouse so I can use it in my own home, and I also generally thought this would be a cool project to make. I also created a poster and research slides to assist in the creation of this project! The files are included in this repo so you can simply download them, then upload to pretty much any slicer and print!
+
+THIS WAS ENTIRELY HUMAN MADE!
 
 <img width="4032" height="3024" alt="IMG_8726 (1) (2)" src="https://github.com/user-attachments/assets/dbaf0e50-4b65-4931-a514-826e24dea1b9" />
 
